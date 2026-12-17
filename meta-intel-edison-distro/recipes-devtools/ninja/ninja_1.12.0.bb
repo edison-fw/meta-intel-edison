@@ -6,7 +6,7 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=a81586a64ad4e476c791cda7e2f2c52e"
 
 DEPENDS = "re2c-native ninja-native cmake-native"
 
-SRCREV = "c9e21dbbc4c746ba397c0f9bec5f65c99f783c08"
+SRCREV = "637697726ce152473d06659919c25b5261ff912b"
 
 SRC_URI = "git://github.com/htot/ninja.git;branch=master;protocol=https \
 	file://ninja.py \
